@@ -1,7 +1,7 @@
 ---
 title: "uruguay-cedula-de-identidad-with-specifications"
 identifier: uruguay-cedula-de-identidad
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

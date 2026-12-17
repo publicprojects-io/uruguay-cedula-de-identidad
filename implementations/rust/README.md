@@ -31,7 +31,7 @@ whether it was issued, and to whom.
 
 ```toml
 [dependencies]
-uruguay-cedula-de-identidad = "0.1.0"
+uruguay-cedula-de-identidad = "0.1.1"
 ```
 
 The minimum supported Rust version is 1.100.

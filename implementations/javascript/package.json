@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/uruguay-cedula-de-identidad-with-javascript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Identity Card Number of Uruguay: format, embedded date and check digit where published. Vanilla JavaScript, no dependencies.",
   "keywords": [
     "national-identifier",

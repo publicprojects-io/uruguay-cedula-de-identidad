@@ -6,7 +6,7 @@
 
   <groupId>io.publicprojects</groupId>
   <artifactId>uruguay-cedula-de-identidad-with-java</artifactId>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
   <packaging>jar</packaging>
 
   <name>uruguay-cedula-de-identidad-with-java</name>

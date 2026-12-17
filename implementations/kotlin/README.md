@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Gradle (Kotlin DSL):
 
 ```kotlin
-implementation("io.publicprojects:uruguay-cedula-de-identidad-with-kotlin:0.1.0")
+implementation("io.publicprojects:uruguay-cedula-de-identidad-with-kotlin:0.1.1")
 ```
 
 Maven:
@@ -42,7 +42,7 @@ Maven:
 <dependency>
   <groupId>io.publicprojects</groupId>
   <artifactId>uruguay-cedula-de-identidad-with-kotlin</artifactId>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
 </dependency>
 ```
 

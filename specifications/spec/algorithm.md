@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Identity Card Number (Uruguay)"
 identifier: uruguay-cedula-de-identidad
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -178,5 +178,5 @@ function weighted_sum(digits, weights):
 
 ## Source
 
-The reference implementation is section `uruguay-cedula-de-identidad` of `generator/defs/uruguay-cedula-de-identidad/defs/rust.rs` in the Rust
+The reference implementation is section `uruguay-cedula-de-identidad` of `uruguay-cedula-de-identidad/defs/rust.rs` in the Rust
 generator, emitted as the crate [`uruguay-cedula-de-identidad`](https://github.com/publicprojects-io/uruguay-cedula-de-identidad/tree/main/implementations/rust).
